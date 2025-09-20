@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "230088631468",
+    "project_id": "inventario-senati",
+    "storage_bucket": "inventario-senati.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:230088631468:android:32eb4487ff37a0a41aab09",
+        "android_client_info": {
+          "package_name": "com.cursosent.inventario"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyAuWxMu1bFKpXhkwOWDgx6u4zi1ukdO9pU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}

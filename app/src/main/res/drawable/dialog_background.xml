@@ -1,0 +1,25 @@
+<?xml version="1.0" encoding="utf-8"?>
+<shape xmlns:android="http://schemas.android.com/apk/res/android">
+    <!-- Gradient de fondo azul -->
+    <gradient
+        android:angle="135"
+        android:startColor="#1976D2"
+        android:centerColor="#2196F3"
+        android:endColor="#42A5F5"
+        android:type="linear" />
+
+    <!-- Esquinas redondeadas -->
+    <corners android:radius="20dp" />
+
+    <!-- Borde azul más oscuro -->
+    <stroke
+        android:width="2dp"
+        android:color="#1565C0" />
+
+    <!-- Sombra interna sutil -->
+    <padding
+        android:left="4dp"
+        android:top="4dp"
+        android:right="4dp"
+        android:bottom="4dp" />
+</shape>

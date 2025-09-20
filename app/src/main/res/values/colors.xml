@@ -1,0 +1,17 @@
+<resources>
+    <!-- Colores para estados de devolución -->
+    <color name="estado_pendiente">#FF8C00</color> <!-- Orange -->
+    <color name="estado_pendiente_light">#FFB347</color> <!-- Light Orange -->
+    <color name="estado_confirmada">#228B22</color> <!-- Green -->
+    <color name="background_light">#F5F5F5</color> <!-- Light Gray -->
+
+    <!-- Colores básicos -->
+    <color name="black">#000000</color>
+    <color name="white">#FFFFFF</color>
+    <color name="morado">#800080</color> <!-- ejemplo púrpura -->
+
+    <!-- Colores adicionales -->
+    <color name="primary">#2196F3</color>
+    <color name="primary_dark">#1976D2</color>
+    <color name="accent">#FF5722</color>
+</resources>

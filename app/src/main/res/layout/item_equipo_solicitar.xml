@@ -1,0 +1,69 @@
+<?xml version="1.0" encoding="utf-8"?>
+<androidx.cardview.widget.CardView
+    xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:id="@+id/cardEquipoSolicitar"
+    android:layout_width="match_parent"
+    android:layout_height="wrap_content"
+    android:layout_margin="8dp"
+    app:cardCornerRadius="12dp"
+    app:cardElevation="6dp"
+    android:clickable="true"
+    android:focusable="true"
+    android:foreground="?android:attr/selectableItemBackground">
+
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="vertical"
+        android:padding="16dp">
+
+        <TextView
+            android:id="@+id/tvTipoMarcaSolicitar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Tipo - Marca"
+            android:textSize="18sp"
+            android:textStyle="bold"
+            android:textColor="@color/black"/>
+
+        <TextView
+            android:id="@+id/tvModeloSolicitar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Modelo: "
+            android:textSize="14sp"
+
+            android:layout_marginTop="4dp"/>
+
+        <TextView
+            android:id="@+id/tvEstadoSolicitar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Estado: "
+            android:textSize="14sp"
+
+            android:layout_marginTop="2dp"/>
+
+        <TextView
+            android:id="@+id/tvUbicacionSolicitar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Ubicación: "
+            android:textSize="14sp"
+
+            android:layout_marginTop="2dp"/>
+
+        <TextView
+            android:id="@+id/tvCantidadSolicitar"
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:text="Disponible: "
+            android:textSize="14sp"
+
+            android:textStyle="bold"
+            android:layout_marginTop="8dp"/>
+
+    </LinearLayout>
+
+</androidx.cardview.widget.CardView>
